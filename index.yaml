@@ -1,5 +1,53 @@
 apiVersion: v1
 entries:
+  vorpilot-agent:
+  - apiVersion: v2
+    appVersion: 0.12.1
+    created: "2026-12-01T00:31:48.038134+01:00"
+    dependencies:
+    - alias: rbacBootstrap
+      condition: rbacBootstrap.enabled
+      name: vorpilot-rbac-bootstrap
+      repository: file://../vorpilot-rbac-bootstrap
+      version: '>=0.0.0-0'
+    description: VorPilot cluster agent — connects a Kubernetes cluster to a VorPilot
+      Server hub
+    digest: 748a85038c059a99bd1407105c283d245746ee3adb82fe45c09e78fad12576b2
+    home: https://vortilis.com
+    kubeVersion: '>=1.27.0-0'
+    name: vorpilot-agent
+    type: application
+    urls:
+    - https://github.com/vortilis/vsb/releases/download/v0.12.1/vorpilot-agent-0.12.1.tgz
+    version: 0.12.1
+  vorpilot-rbac-bootstrap:
+  - apiVersion: v2
+    appVersion: 0.12.1
+    created: "2026-12-01T00:31:48.03837+01:00"
+    description: RBAC for a cluster VorPilot Server reaches directly — impersonator
+      ServiceAccount, its ClusterRole and OIDC group bindings
+    digest: e4ef9f5ae24fc2ad109cddc442db8ac37e0da688c2bac8eeed111e96eaab99d5
+    home: https://vortilis.com
+    kubeVersion: '>=1.27.0-0'
+    name: vorpilot-rbac-bootstrap
+    type: application
+    urls:
+    - https://github.com/vortilis/vsb/releases/download/v0.12.1/vorpilot-rbac-bootstrap-0.12.1.tgz
+    version: 0.12.1
+  vorpilot-server:
+  - apiVersion: v2
+    appVersion: 0.12.1
+    created: "2026-12-01T00:31:48.040511+01:00"
+    description: VorPilot Server — Kubernetes UI with the Scout API, an Envoy proxy,
+      OIDC login and the web UI
+    digest: dc9539899ba60e5657e0ff7abd0fd050b934d980b5697d29eee4de4fac930e1b
+    home: https://vortilis.com
+    kubeVersion: '>=1.33.0-0'
+    name: vorpilot-server
+    type: application
+    urls:
+    - https://github.com/vortilis/vsb/releases/download/v0.12.1/vorpilot-server-0.12.1.tgz
+    version: 0.12.1
   vpce:
   - annotations:
       org.opencontainers.image.revision: 1f3f4d0ce72d892458d29591e7ffe6d210360f36
@@ -37,4 +85,4 @@ entries:
     urls:
     - https://github.com/vortilis/vorpilot/releases/download/v0.13.0/vpce-0.13.0.tgz
     version: 0.13.0
-generated: "2026-11-30T21:17:47.007738594Z"
+generated: "2026-12-01T00:31:48.037016+01:00"
