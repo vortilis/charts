@@ -100,6 +100,19 @@ entries:
     version: 0.12.1
   vorpilot-server:
   - apiVersion: v2
+    appVersion: 0.14.1
+    created: "2026-12-03T23:11:39.626439138Z"
+    description: VorPilot Server — Kubernetes UI with the Scout API, an Envoy proxy,
+      OIDC login and the web UI
+    digest: ddeb6b5a85360123b1c3ef93809107813770d7215ed95e644da6b5e8015e80a1
+    home: https://vortilis.com
+    kubeVersion: '>=1.33.0-0'
+    name: vorpilot-server
+    type: application
+    urls:
+    - https://github.com/vortilis/vsb/releases/download/v0.14.1/vorpilot-server-0.14.1.tgz
+    version: 0.14.1
+  - apiVersion: v2
     appVersion: 0.14.0
     created: "2026-12-03T18:58:45.865948565Z"
     description: VorPilot Server — Kubernetes UI with the Scout API, an Envoy proxy,
@@ -211,4 +224,4 @@ entries:
     urls:
     - https://github.com/vortilis/vorpilot/releases/download/v0.13.0/vpce-0.13.0.tgz
     version: 0.13.0
-generated: "2026-12-03T22:48:17.045676673Z"
+generated: "2026-12-03T23:11:39.623346086Z"
