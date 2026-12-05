@@ -185,6 +185,24 @@ entries:
     version: 0.12.1
   vpce:
   - annotations:
+      org.opencontainers.image.revision: aa76c3641246b8d0cbee5b42b59b768e5021fa72
+    apiVersion: v2
+    appVersion: 0.14.2
+    created: "2026-12-05T03:20:48.29424218Z"
+    description: VorPilot Server CE — a Kubernetes dashboard for a team, behind your
+      OIDC sign-in
+    digest: f6836e89ebfa271889fe298bc27e3a4dca852a570af63c97e1ef657d99c35cc2
+    keywords:
+    - kubernetes
+    - dashboard
+    - vorpilot
+    kubeVersion: '>=1.29.0-0'
+    name: vpce
+    type: application
+    urls:
+    - https://github.com/vortilis/vorpilot/releases/download/v0.14.2/vpce-0.14.2.tgz
+    version: 0.14.2
+  - annotations:
       org.opencontainers.image.revision: ac1ddd6b67de1ff3c2a1a91c6e4d6809b44d693c
     apiVersion: v2
     appVersion: 0.14.1
@@ -256,4 +274,4 @@ entries:
     urls:
     - https://github.com/vortilis/vorpilot/releases/download/v0.13.0/vpce-0.13.0.tgz
     version: 0.13.0
-generated: "2026-12-03T23:11:43.500668535Z"
+generated: "2026-12-05T03:20:48.292642068Z"
