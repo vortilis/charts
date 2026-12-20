@@ -155,6 +155,19 @@ entries:
     version: 0.12.1
   vorpilot-rbac-bootstrap:
   - apiVersion: v2
+    appVersion: 0.16.0
+    created: "2026-12-20T17:57:29.546641571Z"
+    description: RBAC for a cluster VorPilot Server reaches directly — impersonator
+      ServiceAccount, its ClusterRole and OIDC group bindings
+    digest: 3d02f04ebb886bc0f2cb2cca5eef5138719303b962aad57bd2fc40209df28c1b
+    home: https://vortilis.com
+    kubeVersion: '>=1.27.0-0'
+    name: vorpilot-rbac-bootstrap
+    type: application
+    urls:
+    - https://github.com/vortilis/vsb/releases/download/v0.16.0/vorpilot-rbac-bootstrap-0.16.0.tgz
+    version: 0.16.0
+  - apiVersion: v2
     appVersion: 0.15.0
     created: "2026-12-14T17:24:30.592777594Z"
     description: RBAC for a cluster VorPilot Server reaches directly — impersonator
@@ -495,4 +508,4 @@ entries:
     urls:
     - https://github.com/vortilis/vorpilot/releases/download/v0.13.0/vpce-0.13.0.tgz
     version: 0.13.0
-generated: "2026-12-20T17:57:27.898611517Z"
+generated: "2026-12-20T17:57:29.546171193Z"
