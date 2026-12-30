@@ -269,6 +269,19 @@ entries:
     version: 0.12.1
   vorpilot-crds:
   - apiVersion: v2
+    appVersion: 0.21.0
+    created: "2026-12-30T22:00:37.982594342Z"
+    description: VorPilot Server hub CRDs — install once per cluster that runs several
+      hubs
+    digest: c96cf8c0e31e34a81b5439530160a9037b5ab4e8a9ed4c96bf59018e6977ea95
+    home: https://vortilis.com
+    kubeVersion: '>=1.33.0-0'
+    name: vorpilot-crds
+    type: application
+    urls:
+    - https://github.com/vortilis/se/releases/download/v0.21.0/vorpilot-crds-0.21.0.tgz
+    version: 0.21.0
+  - apiVersion: v2
     appVersion: 0.20.0
     created: "2026-12-27T21:33:00.56238127Z"
     description: VorPilot Server hub CRDs — install once per cluster that runs several
@@ -926,4 +939,4 @@ entries:
     urls:
     - https://github.com/vortilis/vorpilot/releases/download/v0.13.0/vpce-0.13.0.tgz
     version: 0.13.0
-generated: "2026-12-30T22:00:35.583517075Z"
+generated: "2026-12-30T22:00:37.982179953Z"
