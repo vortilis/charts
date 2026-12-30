@@ -2,6 +2,25 @@ apiVersion: v1
 entries:
   vorpilot-agent:
   - apiVersion: v2
+    appVersion: 0.21.0
+    created: "2026-12-30T22:00:35.585315953Z"
+    dependencies:
+    - alias: rbacBootstrap
+      condition: rbacBootstrap.enabled
+      name: vorpilot-rbac-bootstrap
+      repository: file://../vorpilot-rbac-bootstrap
+      version: '>=0.0.0-0'
+    description: VorPilot cluster agent — connects a Kubernetes cluster to a VorPilot
+      Server hub
+    digest: 47120c80a0bb06247372007a6632e0ca6e6fb61ec49265b79ce59f1057e62215
+    home: https://vortilis.com
+    kubeVersion: '>=1.27.0-0'
+    name: vorpilot-agent
+    type: application
+    urls:
+    - https://github.com/vortilis/se/releases/download/v0.21.0/vorpilot-agent-0.21.0.tgz
+    version: 0.21.0
+  - apiVersion: v2
     appVersion: 0.20.0
     created: "2026-12-27T21:32:57.072051264Z"
     dependencies:
@@ -907,4 +926,4 @@ entries:
     urls:
     - https://github.com/vortilis/vorpilot/releases/download/v0.13.0/vpce-0.13.0.tgz
     version: 0.13.0
-generated: "2026-12-30T21:28:57.07169943Z"
+generated: "2026-12-30T22:00:35.583517075Z"
